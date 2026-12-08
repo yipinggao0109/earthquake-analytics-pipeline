@@ -1,0 +1,15 @@
+airflow:
+  connections:
+    - conn_id: snowflake_default
+      conn_type: snowflake
+      conn_schema: RAW
+      conn_login: YIPINGGAO
+      conn_extra:
+        account: wkpxmhf-cu79039
+        warehouse: COMPUTE_WH
+        database: EARTHQUAKE_DB
+        role: ACCOUNTADMIN
+        private_key_file: /usr/local/airflow/include/rsa_key.p8
+        authenticator: SNOWFLAKE_JWT
+  pools: []
+  variables: []

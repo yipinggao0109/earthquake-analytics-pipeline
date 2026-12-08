@@ -1,0 +1,8 @@
+.git
+.venv
+__pycache__
+*.pyc
+include/rsa_key.p8
+include/earthquake_dbt_project/target
+include/earthquake_dbt_project/logs
+include/earthquake_dbt_project/dbt_packages

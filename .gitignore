@@ -1,0 +1,14 @@
+.DS_Store
+.env
+.venv/
+.idea/
+__pycache__/
+*.py[cod]
+*.log
+.pytest_cache/
+.streamlit/secrets.toml
+include/rsa_key.p8
+include/earthquake_dbt_project/.user.yml
+include/earthquake_dbt_project/target/
+include/earthquake_dbt_project/logs/
+include/earthquake_dbt_project/dbt_packages/

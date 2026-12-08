@@ -1,0 +1,14 @@
+earthquake_dbt_project:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: wkpxmhf-cu79039
+      user: YIPINGGAO
+      private_key_path: "{{ env_var('SNOWFLAKE_PRIVATE_KEY_PATH', '/usr/local/airflow/include/rsa_key.p8') }}"
+      role: ACCOUNTADMIN
+      database: EARTHQUAKE_DB
+      warehouse: COMPUTE_WH
+      schema: ANALYTICS
+      threads: 4
+      client_session_keep_alive: false

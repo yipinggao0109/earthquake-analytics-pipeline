@@ -1,0 +1,40 @@
+version: 2
+
+models:
+  - name: fct_earthquakes
+    description: Clean event-level earthquake facts with analysis categories.
+    columns:
+      - name: event_id
+        description: Unique USGS event identifier.
+        tests:
+          - not_null
+          - unique
+      - name: event_date
+        tests:
+          - not_null
+      - name: magnitude
+        tests:
+          - not_null
+      - name: magnitude_category
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['Light', 'Moderate', 'Strong', 'Major', 'Great']
+      - name: depth_category
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['Shallow', 'Intermediate', 'Deep']
+
+  - name: agg_daily_seismic_activity
+    description: Daily earthquake counts and summary measurements for the dashboard.
+    columns:
+      - name: event_date
+        tests:
+          - not_null
+          - unique
+      - name: earthquake_count
+        tests:
+          - not_null
