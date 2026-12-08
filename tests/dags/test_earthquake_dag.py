@@ -12,7 +12,7 @@ def test_dag_imports_without_errors():
 def test_earthquake_dag_has_expected_tasks():
     dags_folder = Path(__file__).resolve().parents[2] / "dags"
     dag_bag = DagBag(dag_folder=str(dags_folder), include_examples=False)
-    dag = dag_bag.get_dag("earthquake_analytics_pipeline")
+    dag = dag_bag.dags.get("earthquake_analytics_pipeline")
     assert dag is not None
     assert set(dag.task_ids) == {
         "extract_usgs_api",
