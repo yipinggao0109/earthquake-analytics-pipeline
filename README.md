@@ -122,8 +122,6 @@ The source is the official [USGS Earthquake Catalog API](https://earthquake.usgs
 ## Project documentation
 
 - [Data dictionary](docs/data_dictionary.md)
-- [Video walkthrough outline](docs/video_walkthrough.md)
-- [Final submission checklist](docs/submission_checklist.md)
 
 ## Author
 
